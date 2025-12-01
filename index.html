@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>To-Do Study Planner</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- Splash Screen -->
+<div id="splash">
+  <div id="logo"> My Study Planner</div>
+</div>
+
+<!-- Main App -->
+<div id="app">
+  <div class="container">
+
+    <!-- Task Card -->
+    <div class="card">
+      <h2 class="heading">📝 To-Do Study Plan</h2>
+
+      <div class="form-row">
+        <input id="title" placeholder="Task Title..." />
+        <input id="subject" placeholder="Subject..." />
+        <input id="date" type="date" />
+        <button id="addBtn" onclick="addTask()">Add Task😊</button>
+      </div>
+
+      <div class="tasks" id="taskList"></div>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h3>📅 Overview</h3>
+      <div id="counts"></div>
+      <hr />
+      <h3>Today</h3>
+      <div id="todayList"></div>
+    </aside>
+
+  </div>
+</div>
+
+<div id="success"></div>
+
+<!-- IMPORTANT -->
+<script src="script.js"></script>
+
+</body>
+</html>
